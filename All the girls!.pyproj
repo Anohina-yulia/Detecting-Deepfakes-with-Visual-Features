@@ -1,0 +1,96 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>49a48bd2-621c-4527-b9d3-7bed95102bcd</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>app.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>All the girls!</Name>
+    <RootNamespace>All the girls!</RootNamespace>
+    <IsWindowsApplication>False</IsWindowsApplication>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="analysis_logger.py" />
+    <Compile Include="capture_protect.py" />
+    <Compile Include="emotion_analyzer.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="emotion_bridge.py" />
+    <Compile Include="emotion_worker.py" />
+    <Compile Include="evaluate_lie_signals.py" />
+    <Compile Include="micro_expression.py" />
+    <Compile Include="app.py" />
+    <Compile Include="mimic_analyzer.py" />
+    <Compile Include="NeuralFaceAnalyzerModule.py" />
+    <Compile Include="neural_face_analyzer.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="quality_analyzer.py" />
+    <Compile Include="redness_analyzer.py" />
+    <Compile Include="suspicion_analyzer.py" />
+    <Compile Include="text_correction.py" />
+    <Compile Include="eye_tracker.py" />
+    <Compile Include="face_tracker.py" />
+    <Compile Include="ui_widgets.py" />
+    <Compile Include="video_analysis_worker.py" />
+    <Compile Include="video_source.py" />
+    <Compile Include="whisper_subtitle.py" />
+    <Compile Include="subtitle_storage.py" />
+    <Compile Include="audio_module.py" />
+    <Compile Include="models.py">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="app_paths.py" />
+    <Compile Include="settings_store.py" />
+    <Compile Include="analysis_pipeline.py" />
+    <Compile Include="speech_engine.py" />
+    <Compile Include="session_timeline.py" />
+    <Compile Include="session_history.py" />
+    <Compile Include="gui\__init__.py" />
+    <Compile Include="gui\app.py" />
+    <Compile Include="gui\theme.py" />
+    <Compile Include="gui\icons.py" />
+    <Compile Include="gui\widgets.py" />
+    <Compile Include="gui\video_stage.py" />
+    <Compile Include="gui\observations.py" />
+    <Compile Include="gui\timeline_view.py" />
+    <Compile Include="gui\transcript.py" />
+    <Compile Include="gui\dialogs.py" />
+    <Compile Include="gui\session_worker.py" />
+    <Compile Include="gui\main_window.py" />
+    <Compile Include="tests\test_core.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="gui\" />
+    <Folder Include="gui\assets\" />
+    <Folder Include="tests\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="gui\assets\app.ico" />
+    <Content Include="gui\assets\chevron-down.svg" />
+    <Content Include="requirements-main.txt" />
+    <Content Include="run.bat" />
+    <Content Include="README.md" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>

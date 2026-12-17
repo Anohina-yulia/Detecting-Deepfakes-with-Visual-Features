@@ -1,0 +1,16 @@
+.vs/
+model/
+*.exe
+__pycache__/
+*.pyc
+.venv/
+venv/
+.venv_main/
+.venv_emotion/
+models_cache/
+results/
+/analysis_log.csv
+/subtitles.txt
+/subtitles_live.txt
+logs/
+settings.json
